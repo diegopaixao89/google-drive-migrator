@@ -1,0 +1,13 @@
+credenciais/
+.env
+__pycache__/
+*.py[cod]
+*.log
+.claude/
+HISTORICO_SESSAO*.md
+⭐*
+📖*
+🚀*
+testar_acesso_valeria.py
+RESUMO_PROJETO_GUI.md
+SUGESTOES_MELHORIAS_GUI.md

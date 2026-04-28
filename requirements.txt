@@ -1,0 +1,50 @@
+# Dependências do Projeto - Automação Zeev
+# Python 3.13+
+
+# Web Automation (Selenium para leitura do Zeev)
+selenium==4.16.0
+webdriver-manager==4.0.1
+
+# APIs REST
+requests==2.31.0
+
+# Google Admin SDK API
+google-api-python-client==2.111.0
+google-auth==2.25.2
+google-auth-httplib2==0.2.0
+google-auth-oauthlib==1.2.0
+
+# Microsoft Graph API (Active Directory)
+msal==1.26.0
+
+# Configuração
+python-dotenv==1.0.0
+
+# Agendamento
+schedule==1.2.0
+
+# Monitoramento de recursos
+psutil==5.9.6
+
+# Excel/CSV para relatórios (opcional - comentado para compatibilidade Docker)
+# pandas==2.1.4
+# openpyxl==3.1.2
+
+# Logging
+colorlog==6.8.0
+
+# Utilities
+pytz==2023.3
+
+# Testes (opcional)
+pytest==7.4.3
+pytest-cov==4.1.0
+
+# Interface Gráfica (opcional - apenas para versão premium)
+# Para versão standard (Tkinter), não precisa instalar nada
+customtkinter==5.2.2  # Versão premium com interface moderna
+
+# Melhorias de UI — opcionais, adicionam diálogos e tooltips modernos
+# pip install CTkMessagebox CTkToolTip
+CTkMessagebox>=3.0.0  # Diálogos customizados no estilo CustomTkinter
+CTkToolTip>=0.8       # Tooltips ao passar o mouse nos campos
